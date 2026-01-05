@@ -1,0 +1,52 @@
+# ==================== 微信开发者工具相关 ====================
+# 项目配置文件（包含开发者工具的个性化设置）
+.project.config.json
+# 临时配置文件（自动生成，无需提交）
+.sitemap.json
+# 微信开发者工具的缓存/日志目录
+miniprogram_npm/
+node_modules/
+# 工具生成的临时文件
+*.log
+*.swp
+.DS_Store  # Mac 系统自动生成的隐藏文件
+Thumbs.db  # Windows 系统自动生成的隐藏文件
+
+# ==================== 小程序开发过程中生成的文件 ====================
+# 编译/构建产物（如 uniapp/taro 等框架的编译输出）
+dist/
+build/
+# 本地调试用的临时文件
+debug/
+temp/
+# 环境变量文件（包含密钥、接口地址等敏感信息）
+.env
+.env.*
+# npm 锁文件（可选：如果团队统一版本，可提交 package-lock.json/yarn.lock；否则忽略）
+# package-lock.json
+# yarn.lock
+
+# ==================== 编辑器/IDE 相关 ====================
+# VS Code 配置
+.vscode/
+# WebStorm/IntelliJ 配置
+.idea/
+# Sublime Text 配置
+*.sublime-*
+# Vim 编辑器缓存
+*.swp
+*.swo
+
+# ==================== 其他无用文件 ====================
+# 日志文件
+logs/
+*.log
+# 缓存文件
+cache/
+# 测试文件
+test/
+coverage/
+# 压缩包/安装包
+*.zip
+*.rar
+*.7z
