@@ -7,6 +7,7 @@ Page({
   },
 
   data: {
+    apiResult: '',
     list: [{
       id: 'api',
       name: '开放接口',
@@ -305,5 +306,40 @@ Page({
     this.setData({
       isSetTabBarPage: false
     })
+  },
+  onCallApi() {
+    // 显示加载提示
+    wx.showLoading({
+      title: '调用API中...',
+    });
+    
+    // 直接使用wx.request调用API，简化配置
+    wx.request({
+      url: 'https://springboot-5uul-214259-7-1394501841.sh.run.tcloudbase.com/api/user/info',
+      method: 'GET',
+      success: (res) => {
+        console.log('API返回结果：', res.data);
+        this.setData({
+          apiResult: JSON.stringify(res.data, null, 2)
+        });
+      },
+      fail: (err) => {
+        console.error('API调用失败：', err);
+        this.setData({
+          apiResult: 'API调用失败：' + JSON.stringify(err, null, 2)
+        });
+        
+        // 显示错误提示
+        wx.showModal({
+          title: '调用失败',
+          content: '请确保：1. 已在开发者工具中开启\'不校验合法域名\'选项；2. API地址正确',
+          showCancel: false
+        });
+      },
+      complete: () => {
+        // 隐藏加载提示
+        wx.hideLoading();
+      }
+    });
   },
 })

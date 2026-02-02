@@ -5,6 +5,14 @@
     <view class="index-desc">以下将演示小程序接口能力，具体属性参数详见 <navigator url="/page/component/pages/doc-web-view/doc-web-view" class="weui-agree__link">小程序开发文档</navigator>。</view>
   </view>
   <view class="index-bd">
+    <view class="api-test-section">
+      <view class="api-test-title">API测试</view>
+      <button type="primary" bindtap="onCallApi">调用用户信息API</button>
+      <view class="api-result" wx:if="{{apiResult}}">
+        <view class="result-title">返回结果：</view>
+        <text class="result-content">{{apiResult}}</text>
+      </view>
+    </view>
     <view class="kind-list">
       <block wx:for-items="{{list}}" wx:key="{{item.id}}">
         <view class="kind-list-item">

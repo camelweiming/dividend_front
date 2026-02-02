@@ -5,3 +5,45 @@
   display: inline;
   color: var(--weui-LINK);
 }
+
+.api-test-section {
+  background-color: var(--weui-BG-2);
+  border-radius: 8px;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.1);
+}
+
+.api-test-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  color: var(--weui-FG-0);
+}
+
+.api-test-section button {
+  margin-bottom: 20rpx;
+}
+
+.api-result {
+  background-color: var(--weui-BG-1);
+  border: 1rpx solid var(--weui-BG-3);
+  border-radius: 8rpx;
+  padding: 20rpx;
+  margin-top: 20rpx;
+}
+
+.result-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  color: var(--weui-FG-0);
+}
+
+.result-content {
+  font-size: 28rpx;
+  color: var(--weui-FG-1);
+  word-break: break-all;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
